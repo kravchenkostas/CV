@@ -1,0 +1,115 @@
+{
+   "basics":{
+      "firstName":"Stas",
+      "lastName":"Kravchenko",
+      "title":"Software Engineer / Game Developer",
+      "email":"stanislau.krauchanka@gmail.com",
+      "phone":"+375336628232",
+      "location":{
+         "city":"Minsk",
+         "country":"Republic of Belarus"
+      },
+      "github":"https://github.com/kravchenkostas",
+      "summary":"Game developer and software engineer with experience in Unity, Photon, and Firebase. Skilled in creating game scenes, implementing user authentication, and collaborating in team environments using agile tools."
+   },
+   "experience":[
+      {
+         "position":"Game Developer",
+         "company":"Company Name",
+         "location":"Minsk, Republic of Belarus",
+         "startDate":"2023-04",
+         "endDate":"2024-04",
+         "summary":"Worked as a game developer responsible for implementing features and integrating services.",
+         "highlights":[
+            "Created game scenes based on Figma designs",
+            "Implemented user authentication with Firebase SMS verification",
+            "Stored and validated user registration data in Firebase database",
+            "Integrated advertisements into mobile games",
+            "Tested backend API requests and responses using Postman",
+            "Collaborated with the team using Jira",
+            "Worked with Unity tools such as DOTween and Addressables",
+            "Collaborated in a development team using Git version control (branches, pull requests, conflict resolution)",
+            "Developed and tested multiplayer functionality using Photon Engine",
+            "Performed game testing to ensure stability, performance, and correct gameplay logic"
+         ]
+      }
+   ],
+   "education":[
+      {
+         "institution":"Belarusian state university of informatics and radiolecrtonics",
+         "area":"Software Engineering",
+         "degree":"Associate Degree (Technician Programmer)",
+         "startDate":"2015-09",
+         "endDate":"2018-06"
+      },
+      {
+         "institution":"Institute of information technologies (BSUIR)",
+         "area":"Software Engineering",
+         "degree":"Bachelor of Engineering",
+         "startDate":"2018-09",
+         "endDate":"2022-06"
+      },
+      {
+         "institution":"TECHMeSkills",
+         "area":"Full-Stack Development",
+         "degree":"Course",
+         "startDate":"2022-08",
+         "endDate":"2023-03"
+      },
+      {
+         "institution":"Online Course",
+         "area":"Next.js 15 & React",
+         "degree":"Course",
+         "startDate":null,
+         "endDate":null
+      }
+   ],
+   "skills":{
+      "technical":[
+         "C#",
+         "Unity",
+         "Git",
+         "SQL",
+         "Ruby",
+         "Firebase",
+         "Postman",
+         "Jira",
+         "DOTween",
+         "Addressables"
+      ],
+      "soft":[
+         "Communication",
+         "Adaptability",
+         "Problem solving",
+         "Teamwork"
+      ]
+   },
+   "languages":[
+      {
+         "language":"Russian",
+         "fluency":"Native"
+      },
+      {
+         "language":"Belarusian",
+         "fluency":"Native"
+      },
+      {
+         "language":"English",
+         "fluency":"B1"
+      }
+   ],
+   "projects":[
+      {
+         "name":"Personal/Team Projects",
+         "description":"Developed interactive game features and backend integrations as part of learning and professional work.",
+         "technologies":[
+            "Unity",
+            "Firebase",
+            "C#",
+            "SQL",
+            "React",
+            "Next.js"
+         ]
+      }
+   ]
+}
